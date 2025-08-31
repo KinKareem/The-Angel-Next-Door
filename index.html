@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Website dengan Intro Video</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Intro Video -->
+    <div id="intro-container" class="fade-in">
+        <video id="intro-video" autoplay muted playsinline>
+            <source src="intro.mp4" type="video/mp4">
+        </video>
+        <button id="skip-btn">Skip</button>
+    </div>
+
+    <!-- Konten Utama -->
+    <div id="main-content" class="hidden">
+        <main>
+            <header>
+                <h1>Selamat Datang di Website Anime!</h1>
+                <p>Menampilkan berita, review, dan info anime favoritmu 🎬✨</p>
+
+                <!-- Hamburger Menu -->
+                <button id="hamburger" class="ham-bg">&#9776;</button>
+                <!-- Menu Navigasi -->
+
+                <nav id="nav-menu">
+                    <!-- Gambar di atas -->
+                    <div class="menu-image-top">
+                        <img src="pict 1.jpg" alt="Anime Header">
+                    </div>
+                    <!-- Grid menu -->
+                    <div class="menu-grid">
+                        <a href="#">
+                            <span class="en">TOP</span>
+                            <span class="jp">トップ</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">MOVIE</span>
+                            <span class="jp">ムービー</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">NEWS</span>
+                            <span class="jp">ニュース</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">ONAIR/STREAMING</span>
+                            <span class="jp">オンエア/ストリーミング</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">Blu-ray & DVD</span>
+                            <span class="jp">ブルーレイ＆ディーブイディー</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">INTRODUCTION</span>
+                            <span class="jp">イントロダクション</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">STORY</span>
+                            <span class="jp">あらすじ</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">CHARACTER</span>
+                            <span class="jp">キャラクター</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">STAFF & CAST</span>
+                            <span class="jp">スタッフ＆キャスト</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">MUSIC</span>
+                            <span class="jp">ミュージック</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">SPECIAL</span>
+                            <span class="jp">スペシャル</span>
+                        </a>
+                        <a href="#">
+                            <span class="en">ANOTHER..</span>
+                            <span class="jp">ライッニャ</span>
+                        </a>
+                    </div>
+                    <div class="menu-image-bottom">
+                        <img src="pict 2.jpg" alt="Anime Header">
+                    </div>
+                </nav>
+            </header>
+        </main>
+        <footer>
+            <p>© 2025 Website Anime. Dibuat dengan ❤️ oleh Kamu.</p>
+        </footer>
+    </div>
+
+    <script src="javascript/intro.js"></script>
+    <script src="javascript/nav_burger.js"></script>
+</body>
+
+</html>
