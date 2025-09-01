@@ -1,4 +1,6 @@
 /* Reset */
+
+
 * {
     margin: 0;
     padding: 0;
@@ -8,7 +10,7 @@
 body {
     background: url(bg-content.jpg);
     background-size: cover;
-
+    background-attachment: fixed;
 }
 
 /* Fullscreen intro */
@@ -97,18 +99,18 @@ body {
 
 #hamburger {
     position: fixed;
-    top: 20px;
-    right: 20px;
+    top: 13px;
+    right: 13px;
     z-index: 1002;
-    font-size: 35px;
+    font-size: 50px;
     background: rgba(255, 255, 255, 0.8);
     color: #000000;
     cursor: pointer;
     transition: all 0.5s ease;
     border-radius: 5px;
     border: none;
-    width: 60px;
-    height: 60px;
+    width: 80px;
+    height: 80px;
     display: flex;
     align-items: center;
     justify-content: center;
@@ -211,51 +213,51 @@ body {
 
 /* Stagger delay biar muncul 1 per 1 */
 .menu-grid a:nth-child(1) {
-    transition-delay: 0.1s;
-}
-
-.menu-grid a:nth-child(2) {
-    transition-delay: 0.2s;
-}
-
-.menu-grid a:nth-child(3) {
-    transition-delay: 0.3s;
-}
-
-.menu-grid a:nth-child(4) {
     transition-delay: 0.4s;
 }
 
-.menu-grid a:nth-child(5) {
+.menu-grid a:nth-child(2) {
     transition-delay: 0.5s;
 }
 
-.menu-grid a:nth-child(6) {
+.menu-grid a:nth-child(3) {
     transition-delay: 0.6s;
 }
 
-.menu-grid a:nth-child(7) {
+.menu-grid a:nth-child(4) {
     transition-delay: 0.7s;
 }
 
-.menu-grid a:nth-child(8) {
+.menu-grid a:nth-child(5) {
     transition-delay: 0.8s;
 }
 
-.menu-grid a:nth-child(9) {
+.menu-grid a:nth-child(6) {
     transition-delay: 0.9s;
 }
 
-.menu-grid a:nth-child(10) {
-    transition-delay: 1.0s;
+.menu-grid a:nth-child(7) {
+    transition-delay: 1s;
 }
 
-.menu-grid a:nth-child(11) {
+.menu-grid a:nth-child(8) {
     transition-delay: 1.1s;
 }
 
-.menu-grid a:nth-child(12) {
+.menu-grid a:nth-child(9) {
     transition-delay: 1.2s;
+}
+
+.menu-grid a:nth-child(10) {
+    transition-delay: 1.3s;
+}
+
+.menu-grid a:nth-child(11) {
+    transition-delay: 1.4s;
+}
+
+.menu-grid a:nth-child(12) {
+    transition-delay: 1.5s;
 }
 
 .menu-grid a .en {
@@ -321,6 +323,83 @@ body {
     transition: transform 0.4s ease-in-out;
     transition-delay: 0.5s;
     /* jalankan terakhir */
+}
+
+/* ===== Poster Section ===== */
+
+.poster-container {
+    display: flex;
+}
+
+.poster-main {
+    width: 1170px;
+    height: auto;
+    transition: opacity 0.5s ease-in-out;
+}
+
+/* animasi fade-in + geser */
+@keyframes fadeSlideIn {
+    0% {
+        opacity: 0;
+        transform: translate(-36px, -36px);
+        /* geser lebih jauh */
+    }
+
+    100% {
+        opacity: 1;
+        transform: translate(0, 0);
+        /* posisi normal */
+    }
+}
+
+.poster-main.fade-in {
+    animation: fadeSlideIn 1.5s ease-out forwards;
+    /* lebih lama & smooth */
+}
+
+/* Poster kecil (thumbnail) */
+.poster-change {
+    gap: 10px;
+    display: flex;
+    flex-direction: column;
+    margin-left: 10px;
+    padding-top: 10px;
+}
+
+.poster-btn {
+    background: none;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+    border: none;
+}
+
+.poster-small {
+    display: block;
+    width: 70px;
+    border-radius: 5px;
+    filter: grayscale(100%);
+    /* default abu-abu */
+    transition: filter 0.3s ease;
+    padding: 3px;
+    background: linear-gradient(45deg, #ffcc00, #ffe880);
+}
+
+/* supaya gambar tetap ikut radius */
+.poster-small img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+}
+
+.poster-btn.active .poster-small {
+    filter: grayscale(0%);
+    /* aktif jadi berwarna */
+}
+
+.poster-small:hover {
+    filter: grayscale(0%);
+    /* preview saat hover */
 }
 
 

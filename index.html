@@ -6,6 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Website dengan Intro Video</title>
     <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/@studio-freight/lenis"></script>
 </head>
 
 <body>
@@ -22,9 +23,6 @@
     <div id="main-content" class="hidden">
         <main>
             <header>
-                <h1>Selamat Datang di Website Anime!</h1>
-                <p>Menampilkan berita, review, dan info anime favoritmu 🎬✨</p>
-
                 <!-- Hamburger Menu -->
                 <button id="hamburger" class="ham-bg">&#9776;</button>
                 <!-- Menu Navigasi -->
@@ -90,6 +88,26 @@
                     </div>
                 </nav>
             </header>
+
+            <!-- Poster -->
+            <section class="poster-section">
+                <div class="poster-container">
+                    <img src="poster 2.png" alt="Anime Poster" class="poster-main" id="mainPoster">
+                    <div class="poster-change">
+                        <button class="poster-btn">
+                            <img src="poster 1.png" alt="" class="poster-small">
+                        </button>
+                        <button class="poster-btn">
+                            <img src="poster 2.png" alt="" class="poster-small">
+                        </button>
+                    </div>
+                    <div class="poster-content">
+                        <h1>ノエンジェル ネクスト ドア</h1>
+                        <h1>スポイルド ミー ロッテン</h1>
+                    </div>
+                </div>
+            </section>
+
         </main>
         <footer>
             <p>© 2025 Website Anime. Dibuat dengan ❤️ oleh Kamu.</p>
@@ -98,6 +116,8 @@
 
     <script src="javascript/intro.js"></script>
     <script src="javascript/nav_burger.js"></script>
+    <script src="javascript/main_poster.js"></script>
+    <script src="javascript/smooth_scroll.js"></script>
 </body>
 
 </html>
